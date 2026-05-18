@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-payro-bg: #0A0A0A;
+  --color-payro-stone: #C5B8A8;
+  --color-payro-concrete: #8C7B6B;
+  --color-payro-light: #EDE4D8;
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-instrument);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: transparent;
+    color: var(--color-payro-light);
+    @apply antialiased font-sans overflow-x-hidden;
+  }
+}
